@@ -65,6 +65,10 @@ Always open for new opportunities :sunglasses:
 **Telegram bots:**
 1. [Gandalf](https://github.com/fel88/Gandalf) - remote git patch / build / create PR / QR scanner
 
+
+**Linguistics:**
+1. [LexiDrill](https://github.com/fel88/LexiDrill) - a vocabulary trainer designed to build automatic translation reflexes. Warm-up and tool for interpreters
+
 **Servers:**
 1. [HttpSandbox](https://github.com/fel88/HttpSandbox) - mock HTTP server 
 2. [OpcServer](https://github.com/fel88/OpcServer) - OPC server. Mock hardware devices
